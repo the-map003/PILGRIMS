@@ -1,0 +1,47 @@
+﻿# Dependencies
+/vendor/
+/node_modules/
+/app/vendor/
+/app/node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example
+app/.env
+app/.env.*
+!app/.env.example
+
+# Laravel / Sail
+app/storage/*.key
+app/storage/app/*
+!app/storage/app/.gitignore
+!app/storage/app/public/
+app/storage/app/public/*
+!app/storage/app/public/.gitignore
+app/storage/framework/cache/*
+!app/storage/framework/cache/.gitignore
+app/storage/framework/sessions/*
+!app/storage/framework/sessions/.gitignore
+app/storage/framework/testing/*
+!app/storage/framework/testing/.gitignore
+app/storage/framework/views/*
+!app/storage/framework/views/.gitignore
+app/storage/logs/*
+!app/storage/logs/.gitignore
+app/bootstrap/cache/*
+!app/bootstrap/cache/.gitignore
+app/public/hot
+app/public/storage
+app/public/build
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+*.log
+
+# Docker volumes / local media
+docker-data/

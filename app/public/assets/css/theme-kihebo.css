@@ -1,0 +1,159 @@
+/**
+ * KIHEBO PILGRIMS theme tokens — Marian direction over ZenBlog.
+ * Keep ZenBlog structure; override colours and accents only.
+ */
+
+:root {
+  --marian-blue: #1e3a5f;
+  --marian-blue-soft: #2c5282;
+  --warm-neutral: #f7f4ef;
+  --gold-accent: #c4a35a;
+  --gold-accent-dark: #a4843d;
+
+  --background-color: #ffffff;
+  --default-color: #2a2a2a;
+  --heading-color: #1e3a5f;
+  --accent-color: #1e3a5f;
+  --surface-color: #ffffff;
+  --contrast-color: #ffffff;
+
+  --nav-color: #4a4a4a;
+  --nav-hover-color: #1e3a5f;
+  --nav-mobile-background-color: #ffffff;
+  --nav-dropdown-background-color: #ffffff;
+  --nav-dropdown-color: #4a4a4a;
+  --nav-dropdown-hover-color: #1e3a5f;
+}
+
+.light-background {
+  --background-color: var(--warm-neutral);
+  --surface-color: #ffffff;
+}
+
+.dark-background {
+  --background-color: #152a45;
+  --default-color: #ffffff;
+  --heading-color: #ffffff;
+  --surface-color: #1e3a5f;
+  --contrast-color: #ffffff;
+}
+
+.header .sitename,
+.footer .sitename {
+  color: var(--marian-blue);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.dark-background .sitename {
+  color: #ffffff;
+}
+
+.btn-kihebo,
+.cta-share {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0.55rem 1.15rem;
+  background: var(--marian-blue);
+  color: #fff !important;
+  border-radius: 2px;
+  font-family: var(--nav-font);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+}
+
+.btn-kihebo:hover,
+.cta-share:hover {
+  background: var(--marian-blue-soft);
+  color: #fff !important;
+}
+
+.btn-kihebo-gold {
+  background: var(--gold-accent);
+  color: #1a1a1a !important;
+}
+
+.btn-kihebo-gold:hover {
+  background: var(--gold-accent-dark);
+  color: #fff !important;
+}
+
+.language-switcher {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-left: 0.75rem;
+}
+
+.language-switcher a {
+  font-family: var(--nav-font);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--nav-color);
+  text-decoration: none;
+  padding: 0.35rem 0.4rem;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.language-switcher a.active,
+.language-switcher a:hover {
+  color: var(--gold-accent-dark);
+}
+
+.hero-placeholder {
+  min-height: 280px;
+  background:
+    linear-gradient(135deg, rgba(30, 58, 95, 0.85), rgba(44, 82, 130, 0.7)),
+    var(--warm-neutral);
+  display: flex;
+  align-items: flex-end;
+  padding: 2rem 0;
+}
+
+.hero-placeholder .hero-copy {
+  color: #fff;
+}
+
+.hero-placeholder h1 {
+  color: #fff;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  margin-bottom: 0.75rem;
+}
+
+.hero-placeholder p {
+  color: rgba(255, 255, 255, 0.92);
+  max-width: 36rem;
+}
+
+.format-badge {
+  display: inline-block;
+  font-family: var(--nav-font);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.2rem 0.45rem;
+  background: var(--warm-neutral);
+  color: var(--marian-blue);
+  border-left: 3px solid var(--gold-accent);
+}
+
+@media (max-width: 575.98px) {
+  .header .container {
+    flex-wrap: wrap;
+  }
+
+  .language-switcher {
+    order: 3;
+    width: 100%;
+    justify-content: flex-end;
+    margin: 0.25rem 0 0;
+  }
+}

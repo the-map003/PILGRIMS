@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'main' => 'Menyu nyamukuru',
+    'home' => 'Ahabanza',
+    'pilgrimage' => 'Urugendo rw\'ubusabane',
+    'history' => 'Amateka',
+    'spiritual_meaning' => 'Insiguro y\'umwuka',
+    'kibeho' => 'Kibeho n\'Umukobwa w\'Ibibazo',
+    'prepare' => 'Kwitegura urugendo',
+    'route' => 'Inzira',
+    'route_overview' => 'Incamake n\'ikarita',
+    'testimonies' => 'Ubuhamya',
+    'gallery' => 'Amafoto',
+    'videos' => 'Videwo',
+    'audio' => 'Amajwi',
+    'editions' => 'Inyandiko z\'imyaka',
+    'about' => 'Abo turi',
+    'contact' => 'Twandikire',
+    'share_testimony' => 'Sangiza ubuhamya bwawe',
+    'menu' => 'Fungura menyu',
+    'language' => 'Ururimi',
+    'account' => 'Konti yanjye',
+    'sign_in' => 'Injira',
+];

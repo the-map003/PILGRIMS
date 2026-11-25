@@ -1,0 +1,128 @@
+/* KIHEBO PILGRIMS — Marian tokens over ZenBlog */
+
+:root {
+  --marian-blue: #1e3a5f;
+  --marian-blue-mid: #2c5282;
+  --warm-neutral: #f7f4ef;
+  --gold-accent: #c4a35a;
+  --background-color: #ffffff;
+  --default-color: #212529;
+  --heading-color: #1e3a5f;
+  --accent-color: #2c5282;
+  --surface-color: #ffffff;
+  --contrast-color: #ffffff;
+  --nav-color: #4a5568;
+  --nav-hover-color: #1e3a5f;
+}
+
+.light-background {
+  --background-color: var(--warm-neutral);
+  --surface-color: #ffffff;
+}
+
+.dark-background {
+  --background-color: var(--marian-blue);
+  --default-color: #ffffff;
+  --heading-color: #ffffff;
+  --surface-color: #16304f;
+  --contrast-color: #ffffff;
+}
+
+.footer.dark-background {
+  background: linear-gradient(180deg, #16304f 0%, #0f243a 100%);
+}
+
+.sitename {
+  color: var(--marian-blue);
+  letter-spacing: 0.02em;
+}
+
+.dark-background .sitename {
+  color: #ffffff;
+}
+
+.btn-share-testimony {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 0.9rem;
+  background: var(--gold-accent);
+  color: #1a1a1a !important;
+  font-family: var(--nav-font);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 2px;
+  white-space: nowrap;
+  min-height: 44px;
+}
+
+.btn-share-testimony:hover {
+  background: #d4b56a;
+  color: #1a1a1a !important;
+}
+
+.language-switcher {
+  display: inline-flex;
+  gap: 0.35rem;
+  font-family: var(--nav-font);
+  font-size: 0.8rem;
+}
+
+.language-switcher a {
+  color: var(--nav-color);
+  text-decoration: none;
+  padding: 0.35rem 0.4rem;
+  min-width: 36px;
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.language-switcher a.active,
+.language-switcher a:hover {
+  color: var(--marian-blue);
+  font-weight: 700;
+}
+
+.header-actions {
+  flex-shrink: 0;
+}
+
+.header-account {
+  font-size: 1.35rem;
+  color: var(--nav-color);
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-account:hover {
+  color: var(--marian-blue);
+}
+
+.placeholder-banner {
+  background: linear-gradient(135deg, var(--warm-neutral), #e8eef5);
+  border-left: 4px solid var(--gold-accent);
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.format-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: var(--marian-blue);
+  color: #fff;
+  padding: 0.2rem 0.5rem;
+  border-radius: 2px;
+}
+
+@media (max-width: 1199px) {
+  .btn-share-testimony {
+    display: none;
+  }
+}

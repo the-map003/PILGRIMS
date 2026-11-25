@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'main' => 'Main navigation',
+    'home' => 'Home',
+    'pilgrimage' => 'The Pilgrimage',
+    'history' => 'History',
+    'spiritual_meaning' => 'Spiritual meaning',
+    'kibeho' => 'Kibeho and Our Lady of Sorrows',
+    'prepare' => 'Prepare for the pilgrimage',
+    'route' => 'The Route',
+    'route_overview' => 'Overview and map',
+    'testimonies' => 'Testimonies',
+    'gallery' => 'Gallery',
+    'videos' => 'Videos',
+    'audio' => 'Audio',
+    'editions' => 'Editions',
+    'about' => 'About',
+    'contact' => 'Contact',
+    'share_testimony' => 'Share your testimony',
+    'menu' => 'Open menu',
+    'language' => 'Language',
+    'account' => 'My account',
+    'sign_in' => 'Sign in',
+];

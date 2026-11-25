@@ -11,3 +11,6 @@ One-line records of choices made without blocking the owner.
 | 2026-11-24 | Auth starter: Laravel Breeze (Blade) | Server-rendered, matches template; no SPA |
 | 2026-11-24 | Roles stored as enum on users + policies | Matches SRS §3.3; simple for a small volunteer team |
 | 2026-11-24 | Locale codes: `en`, `fr`, `rw` | English default; Kinyarwanda as `rw` |
+| 2026-11-25 | Local Phase 1 uses SQLite; keep Postgres in Compose for later | `laravelsail/php84-composer` has no `pdo_pgsql`; apt install failed (no network to deb.debian.org). App still targets PostgreSQL in production |
+| 2026-11-25 | App ports 8088 / DB 5433 / Redis 6380 | Host already uses 80, 8080, 5432 |
+| 2026-11-25 | Vendor in Docker volume `pilgrims_vendor` | Windows bind-mount unzip timeouts; volume keeps Composer reliable |

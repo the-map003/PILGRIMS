@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'main' => 'Navigation principale',
+    'home' => 'Accueil',
+    'pilgrimage' => 'Le pèlerinage',
+    'history' => 'Histoire',
+    'spiritual_meaning' => 'Sens spirituel',
+    'kibeho' => 'Kibeho et Notre-Dame des Douleurs',
+    'prepare' => 'Se préparer au pèlerinage',
+    'route' => 'Le parcours',
+    'route_overview' => 'Aperçu et carte',
+    'testimonies' => 'Témoignages',
+    'gallery' => 'Galerie',
+    'videos' => 'Vidéos',
+    'audio' => 'Audio',
+    'editions' => 'Éditions',
+    'about' => 'À propos',
+    'contact' => 'Contact',
+    'share_testimony' => 'Partager votre témoignage',
+    'menu' => 'Ouvrir le menu',
+    'language' => 'Langue',
+    'account' => 'Mon compte',
+    'sign_in' => 'Connexion',
+];
